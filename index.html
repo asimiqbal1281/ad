@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d12"><title>A Surprise for Abdullah</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div><div class="glow glow-a"></div><div class="glow glow-b"></div>
+<audio id="siteMusic" preload="auto" loop>
+  <source src="assets/birthday-track.mp3" type="audio/mpeg">
+</audio>
+<button id="musicToggle" class="music-toggle" aria-label="Play or pause music" hidden>♫ <span>Music</span></button>
+<div id="musicHint" class="music-hint" hidden>Tap to start the music ♪</div>
+
+<main>
+  <section id="login" class="page active login-page">
+    <form id="loginForm" class="glass login-box">
+      <label for="guestName">Name</label>
+      <input id="guestName" autocomplete="off" placeholder="Enter your name" required>
+      <label for="guestPassword">Password</label>
+      <input id="guestPassword" type="password" placeholder="Enter password" required>
+      <button class="btn" type="submit">Login <b>→</b></button>
+      <p id="loginError" class="error" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="countdown" hidden class="page center-page">
+    <p class="kicker">JUST A LITTLE WAIT...</p><div id="countNumber" class="count-number">10</div>
+    <h2 id="countLine">Something special is on its way.</h2>
+    <p class="sub">Listen closely… the countdown will speak each number.</p>
+    <button id="countdownNext" class="btn next" type="button" hidden>Ready for next page <b>→</b></button>
+  </section>
+
+  <section id="wish" hidden class="page center-page wish-page">
+    <div class="confetti" aria-hidden="true">✦　✧　✦　✧　✦</div>
+    <p class="kicker">TODAY, THE SPOTLIGHT IS YOURS</p>
+    <div class="wish-layout">
+      <div class="wish-photo"><img src="assets/photo2.jpg" alt="Abdullah"></div>
+      <div class="wish-text">
+        <p class="script">A day made for you</p>
+        <h1>Happy Birthday,<br><em>Abdullah!</em></h1>
+        <p>May Allah bless you with a life full of peace, good health, success and countless reasons to smile. May every new chapter bring you closer to the dreams you carry in your heart. Keep shining, keep growing, and never lose that smile.</p>
+        <button class="btn next" data-next="cake">Ready for next page <b>→</b></button>
+      </div>
+    </div>
+    <p class="music-note">Your surprise soundtrack starts here ♪</p>
+  </section>
+
+  <section id="cake" hidden class="page center-page">
+    <p class="kicker">TIME FOR THE SWEETEST PART</p><h2>Make a wish, Abdullah!</h2>
+    <p class="sub">A little cake-cutting moment, made just for your day.</p>
+    <div class="cake-frame"><img src="assets/cake-cutting.gif" alt="Animated birthday cake being cut"></div>
+    <p class="cake-caption">One more year. More memories. More reasons to celebrate. ✨</p>
+    <button class="btn next" data-next="memories">Ready for next page <b>→</b></button>
+  </section>
+
+  <section id="memories" hidden class="page memories-page">
+    <div class="section-head"><p class="kicker">THE CAMERA ROLL NEVER LIES</p><h2>Memories & <em>mischief</em></h2>
+    <p class="sub">After the cake celebration, here comes the memories section — one photo at a time.</p></div>
+    <div class="memory-grid">
+      <article class="memory-card"><img src="assets/photo1.jpg" alt="Friend group memory"><div><span>01 / THE SQUAD</span><h3>Meeting of legends</h3><p>When the whole squad gets together, common sense quietly leaves the group chat. 😂</p></div></article>
+      <article class="memory-card"><img src="assets/photo3.jpg" alt="Friends together"><div><span>02 / STREET EDITION</span><h3>Mission: looking serious</h3><p>Everyone understood the assignment. The photographer understood a different assignment. 😭</p></div></article>
+      <article class="memory-card"><img src="assets/photo4.jpg" alt="Selfie memory"><div><span>03 / SELFIE CHECK</span><h3>Camera loves confidence</h3><p>One selfie, ten retakes, and still: “Bro, one more. This one wasn't perfect.” 📸</p></div></article>
+      <article class="memory-card"><img src="assets/photo5.jpg" alt="Friends at an event"><div><span>04 / EVENT MODE</span><h3>Formal outside, chaos inside</h3><p>Looking like a million bucks, behaving like the same old gang. 🤝</p></div></article>
+      <article class="memory-card"><img src="assets/photo6.jpg" alt="Group memory"><div><span>05 / GOOD COMPANY</span><h3>Squad goals unlocked</h3><p>Proof that the best plans usually begin with “Bas 5 minute ke liye milte hain.” 😎</p></div></article>
+      <article class="memory-card"><img src="assets/photo8.jpg" alt="Friends laughing together"><div><span>06 / UNFILTERED</span><h3>Friendship in one frame</h3><p>Some friendships need no caption… but yours still needs a little roasting. 😂</p></div></article>
+    </div>
+    <div class="center"><button class="btn next" data-next="final">Ready for next page <b>→</b></button></div>
+  </section>
+
+  <section id="final" hidden class="page center-page final-page">
+    <p class="kicker">A PRAYER FOR YOUR NEW YEAR</p>
+    <div class="final-photo"><img src="assets/photo7.jpg" alt="A special portrait"></div>
+    <h2 class="final-title">A little poetry,<br><em>a heartfelt dua.</em></h2>
+    <div class="poetry">
+      <p>Har naya din tere liye khushiyon ka paighaam laaye,<br>
+      Har khwaab tera haqeeqat ban kar saamne aaye.<br>
+      Teri raahon mein roshni ho, tere dil ko sukoon mile,<br>
+      Jahan bhi tu qadam rakhe, tujhe izzat aur kamyabi mile.</p>
+    </div>
+    <p class="dua">May Allah protect you from every worry, bless your health and your family, open doors of halal success for you, and fill your life with sincere people, peaceful days and beautiful surprises. Ameen. 🤲</p>
+    <h3 class="closing">Stay blessed, Abdullah. Keep being you. ❤️</h3>
+    <button id="replay" class="text-link">Replay the surprise ↺</button>
+  </section>
+</main>
+<script src="config.js"></script><script src="script.js"></script>
+</body></html>
